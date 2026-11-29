@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>هدية من حمزة لهاجر 💍</title>
+<style>
+:root{--ds-ink:#2b2226;--ds-ink-2:#6f6166;--ds-page:#fffdfc}
+*{box-sizing:border-box}
+html,body{margin:0;background:#f3ecea}
+body{font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic","Noto Sans Arabic",Arial,sans-serif;color:var(--ds-ink);-webkit-text-size-adjust:100%}
+.hh-page{max-width:760px;margin:0 auto;background:var(--ds-page);padding:24px;min-height:100vh;overflow:hidden}
+@media(min-width:768px){.hh-page{padding:36px}}
+[hidden]{display:none!important}
+.hh-vcard video{display:block;width:100%;aspect-ratio:9/16;object-fit:cover;background:#2a0a1c}
+.hh-hero{background-image:url(media/hero.jpg)}
+button{font-family:inherit}
+html, body, #root { margin: 0; min-height: 100%; }
+body { background: var(--ds-page); }
+
+/* ===== New Year gift page (hh-) ===== */
+
+.hh-intro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    min-height: 520px;
+    text-align: center;
+    padding: 32px 8px;
+    background:
+        radial-gradient(circle at 20% 15%, rgba(255, 214, 165, 0.35), transparent 45%),
+        radial-gradient(circle at 80% 85%, rgba(255, 183, 197, 0.35), transparent 45%),
+        linear-gradient(180deg, #fff8f2 0%, #ffeef3 100%);
+    margin: -24px -24px 0;
+    padding: 32px 24px;
+    box-sizing: border-box;
+}
+@media (min-width: 768px) {
+    .hh-intro { margin: -36px -36px 0; padding: 48px 36px; }
+}
+
+.hh-intro-kicker {
+    margin: 0;
+    color: #8a5a2b;
+    font-size: 15px;
+}
+
+.hh-search {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    max-width: 420px;
+    background: #fff;
+    border-radius: 999px;
+    padding: 16px 22px;
+    box-shadow: 0 6px 24px rgba(37, 31, 33, 0.12);
+    border: 1px solid #f3e3da;
+}
+
+.hh-search-icon { font-size: 18px; }
+
+.hh-search-text {
+    font-size: 16px;
+    color: var(--ds-ink);
+    font-weight: 600;
+}
+
+.hh-caret {
+    width: 2px;
+    height: 20px;
+    background: var(--ds-ink);
+    animation: hh-blink 1s steps(1) infinite;
+}
+@keyframes hh-blink { 50% { opacity: 0; } }
+
+.hh-button {
+    appearance: none;
+    border: none;
+    cursor: pointer;
+    border-radius: 999px;
+    padding: 16px 40px;
+    font-size: 18px;
+    font-weight: 600;
+    font-family: inherit;
+    color: #fff;
+    background: linear-gradient(135deg, #e2557a 0%, #d4385f 100%);
+    box-shadow: 0 8px 22px rgba(212, 56, 95, 0.35);
+    min-height: 44px;
+    transition: transform 0.15s ease;
+}
+.hh-button:active { transform: scale(0.97); }
+
+.hh-button-ghost {
+    background: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 214, 150, 0.8);
+    color: #ffe9c4;
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.35);
+    backdrop-filter: blur(4px);
+}
+
+.hh-intro-hint {
+    margin: 0;
+    font-size: 13px;
+    color: #a0776a;
+}
+
+/* Hero */
+
+.hh-hero {
+    position: relative;
+    margin: -24px -24px 0;
+    min-height: 560px;
+    background-size: cover;
+    background-position: center 30%;
+    display: flex;
+}
+@media (min-width: 768px) {
+    .hh-hero { margin: -36px -36px 0; }
+}
+
+.hh-hero-overlay {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    text-align: center;
+    padding: 64px 24px;
+    background: linear-gradient(180deg, rgba(42, 8, 28, 0.55) 0%, rgba(42, 8, 28, 0.25) 45%, rgba(42, 8, 28, 0.65) 100%);
+}
+
+.hh-hero-year {
+    margin: 0;
+    font-size: 84px;
+    line-height: 1;
+    font-weight: 700;
+    color: #ffd98a;
+    text-shadow: 0 0 24px rgba(255, 200, 90, 0.65), 0 2px 8px rgba(0, 0, 0, 0.5);
+    letter-spacing: 0.04em;
+}
+@media (min-width: 768px) {
+    .hh-hero-year { font-size: 120px; }
+}
+
+.hh-hero-names {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 600;
+    color: #fff5e3;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.6);
+}
+@media (min-width: 768px) {
+    .hh-hero-names { font-size: 38px; }
+}
+
+.hh-hero-line {
+    margin: 0;
+    font-size: 16px;
+    line-height: 1.9;
+    color: #ffe9c4;
+    text-shadow: 0 1px 6px rgba(0, 0, 0, 0.6);
+}
+
+/* Sections */
+
+.hh-section {
+    padding: 44px 4px 8px;
+    text-align: center;
+}
+
+.hh-heading {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--ds-ink);
+}
+
+.hh-sub {
+    margin: 6px 0 18px;
+    font-size: 14px;
+    color: var(--ds-ink-2);
+}
+
+.hh-done {
+    font-size: 18px;
+    font-weight: 600;
+    color: #d4385f;
+}
+
+/* Countdown */
+
+.hh-count {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin: 14px 0 4px;
+}
+
+.hh-count-box {
+    background: linear-gradient(160deg, #3a0f26 0%, #5a1a3a 100%);
+    border: 1px solid rgba(255, 217, 138, 0.35);
+    border-radius: 16px;
+    min-width: 72px;
+    padding: 14px 10px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    box-shadow: 0 6px 18px rgba(58, 15, 38, 0.25);
+}
+
+.hh-count-num {
+    font-size: 28px;
+    font-weight: 700;
+    color: #ffd98a;
+    font-variant-numeric: tabular-nums;
+}
+
+.hh-count-label {
+    font-size: 12px;
+    color: #f5cfdc;
+}
+
+/* Promise cards */
+
+.hh-cards {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+@media (min-width: 768px) {
+    .hh-cards { grid-template-columns: 1fr 1fr; }
+}
+
+.hh-card {
+    appearance: none;
+    font-family: inherit;
+    text-align: start;
+    cursor: pointer;
+    border-radius: 20px;
+    border: 1px solid #f6e2e8;
+    background: linear-gradient(160deg, #fff 0%, #fff5f7 100%);
+    box-shadow: 0 6px 18px rgba(37, 31, 33, 0.08);
+    padding: 20px 22px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    min-height: 44px;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+.hh-card:active { transform: scale(0.98); }
+.hh-card.is-open {
+    background: linear-gradient(160deg, #fff 0%, #fff0ec 100%);
+    border-color: #f3c9b8;
+}
+
+.hh-card-heart { font-size: 22px; }
+
+.hh-card-title {
+    font-size: 17px;
+    font-weight: 600;
+    color: var(--ds-ink);
+}
+
+.hh-card-hint {
+    font-size: 13px;
+    color: var(--ds-ink-2);
+}
+
+.hh-card-body {
+    font-size: 15px;
+    line-height: 1.9;
+    color: var(--ds-ink);
+    animation: hh-fadein 0.35s ease;
+}
+@keyframes hh-fadein { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* Mini notes */
+
+.hh-notes {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 12px;
+}
+@media (min-width: 768px) {
+    .hh-notes { grid-template-columns: 1fr 1fr; }
+}
+
+.hh-note {
+    background: #fffaf3;
+    border: 1px solid #f3e6cf;
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    text-align: start;
+    box-shadow: 0 4px 14px rgba(37, 31, 33, 0.06);
+}
+.hh-note p { margin: 0; font-size: 14px; line-height: 1.8; color: var(--ds-ink); }
+.hh-note-heart { font-size: 16px; margin-top: 2px; }
+
+/* Wishes */
+
+.hh-wishes {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: start;
+}
+.hh-wishes li {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+    background: #fff3f6;
+    border: 1px solid #f6d9e2;
+    border-radius: 16px;
+    padding: 14px 18px;
+    font-size: 15px;
+    line-height: 1.8;
+    color: var(--ds-ink);
+}
+.hh-wish-star { font-size: 16px; margin-top: 3px; }
+
+/* Letter */
+
+.hh-letter {
+    background: linear-gradient(180deg, #fffdf6 0%, #fff8ea 100%);
+    border: 1px solid #f0e3c4;
+    border-radius: 20px;
+    padding: 26px 24px;
+    text-align: start;
+    box-shadow: 0 8px 22px rgba(37, 31, 33, 0.08);
+}
+.hh-letter p {
+    margin: 0 0 16px;
+    font-size: 15px;
+    line-height: 2;
+    color: var(--ds-ink);
+}
+.hh-letter-salam {
+    font-weight: 700;
+    font-size: 17px !important;
+}
+.hh-letter-sign {
+    margin-bottom: 0 !important;
+    font-weight: 600;
+    color: #b0325a !important;
+}
+
+/* Footer */
+
+.hh-footer {
+    margin: 40px -24px -24px;
+    padding: 36px 24px 44px;
+    text-align: center;
+    background: linear-gradient(180deg, #3a0f26 0%, #2a0a1c 100%);
+    color: #ffe9c4;
+}
+@media (min-width: 768px) {
+    .hh-footer { margin: 48px -36px -36px; }
+}
+.hh-footer p { margin: 0 0 8px; font-size: 17px; font-weight: 600; }
+.hh-footer-sub { font-size: 13px !important; font-weight: 400 !important; color: #f0bccd; }
+
+/* Reveal on scroll */
+
+.hh-reveal {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.hh-reveal.hh-visible {
+    opacity: 1;
+    transform: none;
+}
+
+
+@media (min-width: 768px) {
+    .hh-hero { min-height: 680px; }
+    .hh-intro { min-height: 560px; }
+}
+
+
+
+.hh-grad {
+    background: linear-gradient(160deg, #3a0f26 0%, #5a1a3a 100%);
+    border: 1px solid rgba(255, 217, 138, 0.35);
+    border-radius: 20px;
+    padding: 24px 22px;
+    text-align: start;
+    box-shadow: 0 8px 22px rgba(58, 15, 38, 0.25);
+}
+.hh-grad p { margin: 0 0 14px; font-size: 15px; line-height: 2; color: #ffe9c4; }
+.hh-grad .hh-grad-end { margin-bottom: 0; font-weight: 600; color: #ffd98a; }
+
+
+
+.hh-videos { display: flex; flex-direction: column; align-items: center; gap: 16px; }
+.hh-vcard {
+    width: 100%;
+    max-width: 320px;
+    border-radius: 20px;
+    overflow: hidden;
+    background: #2a0a1c;
+    border: 1px solid rgba(255, 217, 138, 0.35);
+    box-shadow: 0 8px 22px rgba(58, 15, 38, 0.25);
+}
+.hh-video { display: block; width: 100%; aspect-ratio: 9 / 16; object-fit: cover; background: #2a0a1c; }
+@media (min-width: 768px) {
+    .hh-videos { flex-direction: row; justify-content: center; align-items: flex-start; }
+}
+
+
+
+.hh-vcard { position: relative; }
+.hh-vplay {
+    position: absolute; inset: 0; margin: auto; width: 72px; height: 72px; border-radius: 50%;
+    border: 1px solid rgba(255, 217, 138, 0.8); background: rgba(12, 18, 48, 0.65);
+    color: #ffd98a; font-size: 28px; cursor: pointer;
+}
+.hh-vfail { margin: 0; padding: 12px 14px; font-size: 13px; color: #ffe9c4; text-align: center; }
+
+
+</style></head><body><div class="hh-page">
+<section class="hh-intro" id="intro">
+<p class="hh-intro-kicker">💍 مفاجأة صغيرة قبل السنة الجديدة 💍</p>
+<div class="hh-search" role="img" aria-label="شريط بحث مكتوب فيه: أحلى حبيبة أدخل بيها 2027"><span class="hh-search-icon">🔍</span><span class="hh-search-text">أحلى حبيبة أدخل بيها <bdi>2027</bdi></span><span class="hh-caret"></span></div>
+<button type="button" class="hh-button" id="openBtn">لقيتها ❤️</button>
+<p class="hh-intro-hint">دوسي يا هاجر عشان تشوفي هديتك</p>
+</section>
+<div id="main" hidden>
+<section class="hh-hero" id="hero"><div class="hh-hero-overlay"><p class="hh-hero-year" dir="ltr">2027</p><p class="hh-hero-names">حمزة و هاجر</p><p class="hh-hero-line">كل سنة وانتِ حبيبتي يا هاجر ❤️<br>السنة الجديدة أحلى بيكي وبوجودك في حياتي</p><button type="button" class="hh-button hh-button-ghost" id="toCount">دوسي هنا 👇</button></div></section>
+<section class="hh-section hh-reveal" id="count"><h2 class="hh-heading">فاضل على <bdi>2027</bdi> ⏳</h2>
+<div class="hh-count" dir="ltr" id="cd"><div class="hh-count-box"><span class="hh-count-num" id="d">00</span><span class="hh-count-label">يوم</span></div><div class="hh-count-box"><span class="hh-count-num" id="h">00</span><span class="hh-count-label">ساعة</span></div><div class="hh-count-box"><span class="hh-count-num" id="m">00</span><span class="hh-count-label">دقيقة</span></div><div class="hh-count-box"><span class="hh-count-num" id="s">00</span><span class="hh-count-label">ثانية</span></div></div>
+<p class="hh-done" id="done" hidden>السنة الجديدة جات! كل سنة وانتِ حبيبتي يا هاجر 🎉❤️</p>
+<p class="hh-sub">كل ثانية بتعدي بتقربنا من سنة جديدة نعيشها سوا ❤️</p></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">وعودي ليكي 🤝</h2><p class="hh-sub">دوسي على أي كارت عشان تشوفي الوعد كامل 💝</p><div class="hh-cards"><button type="button" class="hh-card" aria-expanded="false"><span class="hh-card-heart">🤍</span><span class="hh-card-title">أوعدك أحبك أكتر كل يوم</span><span class="hh-card-hint">دوسي عشان تشوفي الوعد 👆</span><span class="hh-card-body" hidden>مهما عدى الوقت هفضل أحبك زي أول يوم، وأكتر. حبك مش عادة عندي، ده أحلى حاجة بصحى عليها.</span></button><button type="button" class="hh-card" aria-expanded="false"><span class="hh-card-heart">🤍</span><span class="hh-card-title">أوعدك أفضل جنبك</span><span class="hh-card-hint">دوسي عشان تشوفي الوعد 👆</span><span class="hh-card-body" hidden>في الفرح وفي الزعل، في اليوم الحلو واليوم التقيل، هتلاقيني جنبك ماسك إيدك ومش هسيبها.</span></button><button type="button" class="hh-card" aria-expanded="false"><span class="hh-card-heart">🤍</span><span class="hh-card-title">أوعدك أسمعك وأحتويكي</span><span class="hh-card-hint">دوسي عشان تشوفي الوعد 👆</span><span class="hh-card-body" hidden>كلامك عندي أهم من أي حاجة. لما تزعلي هبقى حضنك، ولما تفرحي هبقى أول واحد يضحك معاكي.</span></button><button type="button" class="hh-card" aria-expanded="false"><span class="hh-card-heart">🤍</span><span class="hh-card-title">أوعدك نبني حلمنا سوا</span><span class="hh-card-hint">دوسي عشان تشوفي الوعد 👆</span><span class="hh-card-body" hidden>كل حلم ليكي هو حلمي، وكل خطوة هنمشيها سوا لحد ما نوصل لبيتنا وحياتنا اللي نفسنا فيها.</span></button></div></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">كلمتين من قلبي ليكي 💌</h2><div class="hh-notes"><div class="hh-note"><span class="hh-note-heart">❤️</span><p>انتِ مش بس حبيبتي، انتِ صاحبتي وأقرب حد لقلبي.</p></div><div class="hh-note"><span class="hh-note-heart">❤️</span><p>ضحكتك هي أحلى صوت في الدنيا، وأي يوم مفيهوش ضحكتك بيبقى ناقص.</p></div><div class="hh-note"><span class="hh-note-heart">❤️</span><p>أنا بحمد ربنا كل يوم إنك في حياتي، وإنك نصيبي الحلو.</p></div><div class="hh-note"><span class="hh-note-heart">❤️</span><p>أجمل حاجة في 2026 إني قابلتك، وأحلى حاجة في 2027 إنك هتفضلي معايا.</p></div></div></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">حلمي معاكي 🏡</h2><div class="hh-grad"><p>نفسي نبني بيت صغير مليان حب، فيه ضحكتك وصوتك وريحة أكلك، وأرجع من الشغل ألاقيكي مستنياني.</p><p>نفسي أشوفك عروستي بفستانك الأبيض، وأنا أكتر واحد في الدنيا فرحان، وأقول للكل: دي هاجر، حبيبتي وحياتي وأغلى حاجة عندي.</p><p class="hh-grad-end">ربنا يجمعنا على خير ويكتبلنا نصيب حلو سوا 🤍</p></div></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">أمنياتنا في <bdi>2027</bdi> 🌟</h2><ul class="hh-wishes"><li><span class="hh-wish-star">⭐</span><span>نفضل سوا ومحدش يفرقنا أبداً</span></li><li><span class="hh-wish-star">⭐</span><span>نحقق كل حلم بنحلمه خطوة خطوة</span></li><li><span class="hh-wish-star">⭐</span><span>كل يوم في 2027 يجيبلنا لحظة حلوة نفتكرها</span></li><li><span class="hh-wish-star">⭐</span><span>ربنا يجمعنا في بيت واحد ويبارك لنا في حبنا</span></li></ul></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">حاجات حبيت أوريهالك 🎬</h2><p class="hh-sub">دوسي على الفيديو عشان يشتغل</p><div class="hh-videos">
+<div class="hh-vcard"><video controls playsinline preload="metadata" poster="media/poster1.jpg" src="media/video1.mp4"></video></div>
+<div class="hh-vcard"><img class="hh-video" src="media/photo.jpg" alt="صورة هاجر"></div>
+<div class="hh-vcard"><video controls playsinline preload="metadata" poster="media/poster2.jpg" src="media/video2.mp4"></video></div>
+</div></section>
+<section class="hh-section hh-reveal"><h2 class="hh-heading">رسالة من حمزة ✉️</h2><div class="hh-letter"><p class="hh-letter-salam">حبيبتي هاجر، كل سنة وانتِ طيبة ❤️</p><p>مع أول يوم في السنة الجديدة حبيت أكتبلك كلمتين من قلبي. انتِ مش مجرد حبيبتي، انتِ الضحكة اللي بتنور يومي، والصاحبة اللي بحكيلها كل حاجة، والإيد اللي دايماً بلاقيها جنب إيدي.</p><p>إحنا عدينا مع بعض أيام حلوة وأيام تقيلة، وفي كل مرة كنتي أحلى حاجة فيها. وعشان كده داخل <bdi>2027</bdi> وأنا متأكد إنها سنتنا: سنة حبنا وفرحنا وكل حاجة حلوة بنستاهلها.</p><p>أنا مش هقول كلام كبير. هقول حاجة واحدة بس: بحبك، وأنا جنبك. في الفرح وفي الزعل، النهارده وبكرة وطول عمرنا.</p><p class="hh-letter-sign">بحبك،<br>حمزة ❤️</p></div></section>
+<footer class="hh-footer hh-reveal"><p>💍 كل سنة وانتِ طيبة يا أغلى حبيبة 💍</p><p class="hh-footer-sub">هدية رأس السنة من حمزة — <bdi>2027</bdi></p></footer>
+</div></div>
+<script>
+(function(){
+var T=new Date("2027-01-01T00:00:00+02:00").getTime();
+function p(n){return String(n).padStart(2,"0")}
+function tick(){var x=Math.max(0,T-Date.now());
+document.getElementById("d").textContent=p(Math.floor(x/864e5));
+document.getElementById("h").textContent=p(Math.floor(x/36e5)%24);
+document.getElementById("m").textContent=p(Math.floor(x/6e4)%60);
+document.getElementById("s").textContent=p(Math.floor(x/1e3)%60);
+if(x<=0){document.getElementById("cd").hidden=true;document.getElementById("done").hidden=false}}
+tick();setInterval(tick,1000);
+function reveal(){var els=[].slice.call(document.querySelectorAll(".hh-reveal"));
+if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("hh-visible")});return}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("hh-visible");io.unobserve(e.target)}})},{threshold:0.12});
+els.forEach(function(e){io.observe(e)})}
+document.getElementById("openBtn").onclick=function(){
+document.getElementById("intro").hidden=true;document.getElementById("main").hidden=false;reveal();
+document.getElementById("hero").scrollIntoView({behavior:"smooth",block:"start"})};
+document.getElementById("toCount").onclick=function(){document.getElementById("count").scrollIntoView({behavior:"smooth",block:"start"})};
+[].forEach.call(document.querySelectorAll(".hh-card"),function(c){c.onclick=function(){
+var o=c.classList.toggle("is-open");c.setAttribute("aria-expanded",o);
+c.querySelector(".hh-card-body").hidden=!o;c.querySelector(".hh-card-hint").hidden=o;c.querySelector(".hh-card-heart").textContent=o?"💛":"🤍"}});
+})();
+</script></body></html>
